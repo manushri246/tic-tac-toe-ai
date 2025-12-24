@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic Tac Toe — Pro Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Tic Tac Toe <span>— Pro Edition</span></h1>
+      <p class="tag">Minimax + Alpha–Beta AI • AI Assist • Themes • Scoreboard</p>
+    </header>
+
+    <section class="controls">
+      <div class="mode-select">
+        <label>Mode:</label>
+        <select id="mode">
+          <option value="pve">Player vs AI</option>
+          <option value="pvp">Player vs Player</option>
+        </select>
+      </div>
+
+      <div class="choice-select">
+        <label>Choose:</label>
+        <button id="chooseX" class="choice active">X</button>
+        <button id="chooseO" class="choice">O</button>
+      </div>
+
+      <div class="buttons">
+        <button id="aiAssist" class="btn ghost">AI Assist: OFF</button>
+        <button id="theme" class="btn ghost">Theme</button>
+        <button id="newGame" class="btn">New Game</button>
+        <button id="restart" class="btn ghost">Restart Match</button>
+      </div>
+    </section>
+
+    <section class="board-wrap">
+      <div id="board" class="board" aria-label="Tic Tac Toe Board" role="grid"></div>
+      <div class="message" id="message"></div>
+    </section>
+
+    <aside class="scoreboard">
+      <h3>Scoreboard</h3>
+      <div class="scores">
+        <div class="score-item">You: <span id="scoreYou">0</span></div>
+        <div class="score-item">AI / P2: <span id="scoreAI">0</span></div>
+        <div class="score-item">Draws: <span id="scoreDraw">0</span></div>
+      </div>
+    </aside>
+
+    <footer class="footer">
+      <small>Now with Alpha–Beta AI, Themes, and AI Assistance.</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
